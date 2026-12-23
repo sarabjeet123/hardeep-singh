@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <title>Advocate Hardeep Singh Appu</title>
-<meta name="claude:search" content="Website of Advocate Hardeep Singh Appu, Delhi High Court. A black and white 3D courthouse opens as you scroll: through the gates, up the steps and into a hall with the scales of justice. Then his profile, what the High Court hears, how a case moves, and a phone number. English and Hindi. Lawyer portfolio, law firm landing page.">
+<meta name="claude:search" content="Website of Advocate Hardeep Singh Appu, Delhi High Court. The banner shows him before a misty domed court, a gavel falls, then a bronze Lady Justice stands in a golden hall. Turning service cards on divorce, custody and maintenance, a 3D bust, case files, papers checklist, questions, and a query form that opens in WhatsApp or SMS. English and Hindi. Lawyer landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" as="image" href="portrait.webp">
+<link rel="preload" as="image" href="court.webp">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,300..800&family=Anek+Latin:wdth,wght@75..125,300..800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 /* Silver-print greys from the reference photographs, plus one colour: the red tape that ties an Indian case file */
 :root{color-scheme:dark;--fog:#c5c8c9;--ink:#0a0a0a;--white:#f7f7f5;--soot:#2b2c2d;--tape:#a8201f}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
 body{margin:0;background:#000;color:var(--white);font:400 17px/1.6 "Anek Latin","Anek Devanagari",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}
 h2{font-weight:700;font-stretch:75%;font-size:clamp(38px,6vw,76px);line-height:1;text-wrap:balance}
@@ -23,12 +26,14 @@ button{font:inherit;cursor:pointer}
 .btn:hover{background:#c52a28}
 .btn{position:relative;gap:12px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;box-shadow:inset 0 -4px 0 rgba(0,0,0,.28)}
 .btn::before{content:"";width:24px;height:24px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(-45 12 12)'%3E%3Crect x='1' y='4.5' width='3' height='11' rx='1'/%3E%3Crect x='4.8' y='5.6' width='3.4' height='8.8'/%3E%3Crect x='9' y='4.5' width='3' height='11' rx='1' transform='translate(0 0)'/%3E%3Crect x='12' y='8.8' width='13' height='2.6' rx='1.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg transform='rotate(-45 12 12)'%3E%3Crect x='1' y='4.5' width='3' height='11' rx='1'/%3E%3Crect x='4.8' y='5.6' width='3.4' height='8.8'/%3E%3Crect x='9' y='4.5' width='3' height='11' rx='1' transform='translate(0 0)'/%3E%3Crect x='12' y='8.8' width='13' height='2.6' rx='1.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;transform-origin:85% 85%}
+.btn.ico::before{display:none}.btn.ico i{font-size:22px}.btn.hit.ico i{animation:strike .55s}
 .btn::after{content:"";position:absolute;inset:0;border:2px solid var(--tape);opacity:0;pointer-events:none}
 .btn.hit{animation:sink .55s}.btn.hit::before{animation:strike .55s cubic-bezier(.5,0,.6,1)}.btn.hit::after{animation:ring .6s .24s ease-out}
 @keyframes strike{0%{transform:rotate(0)}32%{transform:rotate(38deg)}50%{transform:rotate(-24deg)}66%{transform:rotate(-12deg)}78%{transform:rotate(-22deg)}100%{transform:rotate(0)}}
 @keyframes sink{0%,44%{transform:none}52%{transform:translateY(4px);box-shadow:inset 0 0 0 rgba(0,0,0,.28)}100%{transform:none}}
 @keyframes ring{0%{opacity:1;transform:none}100%{opacity:0;transform:scale(1.14,1.5)}}
 html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.22}
+.btn.wapp{background:#128c4b;color:#fff}.btn.wapp:hover{background:#0f7a41}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -45,50 +50,82 @@ html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.22}
 .nav a:not(.me){background:linear-gradient(var(--tape),var(--tape)) 0 85%/0 3px no-repeat;transition:background-size .3s}.nav a:not(.me):hover{background-size:100% 3px}
 .nav button{transition:background .2s,color .2s}@media(hover:hover){.nav button:hover{background:var(--tape);border-color:var(--tape);color:#fff}}
 .nav button{background:none;border:1.5px solid currentColor;color:inherit;min-width:64px;min-height:44px;font-weight:600}
-@media(max-width:760px){.nav a:not(.me){display:none}}
+@media(max-width:1000px){.nav .opt{display:none}}@media(max-width:760px){.nav a:not(.me){display:none}}
 </style>
 <header class="nav" id="nav"><div class="wrap">
   <a class="me" href="#top" data-hi="अधि. हरदीप सिंह अप्पू">Adv. Hardeep Singh Appu</a>
   <a href="#profile" data-hi="परिचय">Profile</a>
-  <a href="#court" data-hi="हाई कोर्ट">The High Court</a>
-  <a href="#path" data-hi="केस की प्रक्रिया">How a case moves</a>
+  <a href="#services" data-hi="सेवाएँ">Services</a>
+  <a class="opt" href="#court" data-hi="हाई कोर्ट">The High Court</a>
+  <a class="opt" href="#ask" data-hi="आम सवाल">Questions</a>
+  <a href="#query" data-hi="सवाल भेजें">Send a query</a>
   <a href="#contact" data-hi="संपर्क">Contact</a>
   <button id="lang" type="button" lang="hi" aria-label="हिन्दी में देखें">हिन्दी</button>
 </div></header>
 
 <main id="top">
 <style>
-.stage{height:560vh;background:var(--fog);position:relative}
-.view{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--fog)}
-.view canvas,.view .still{position:absolute;inset:0;width:100%;height:100%;display:block}
-.view .still{object-fit:cover;object-position:50% 100%}
-.name{position:absolute;inset:clamp(66px,9vh,96px) 0 auto;text-align:center;color:var(--ink);font-weight:800;font-stretch:75%;font-size:min(14.6vw,46vh);line-height:.86;letter-spacing:-.02em;white-space:nowrap;will-change:transform}
-.name span{display:inline-block}
-.name.wait span{opacity:0}.name.slam span{animation:slam .5s cubic-bezier(.15,.9,.3,1) both}
-.name.slam span:nth-child(2){animation-delay:.1s}.name.slam span:nth-child(3){animation-delay:.2s}
-@keyframes slam{0%{opacity:0;transform:scale(1.5) translateY(-14%)}45%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:none}}
-.shade{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(transparent,rgba(0,0,0,.82));pointer-events:none}
-.intro{position:absolute;max-width:none;inset:auto 0 calc(clamp(26px,6vh,60px) + var(--note,0px));transition:bottom .5s;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;color:#fff}
-.intro p{font-size:clamp(24px,3.1vw,40px);line-height:1.1;font-weight:600;font-stretch:85%}
-.say{position:absolute;inset:auto 0 11vh;text-align:center;font-weight:700;font-stretch:75%;font-size:clamp(46px,9vw,132px);line-height:.95;color:#fff;opacity:0;pointer-events:none;text-shadow:0 2px 40px rgba(0,0,0,.65)}
-.grain{position:absolute;inset:0;pointer-events:none;opacity:.2;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
-@media(max-width:760px){.grain{mix-blend-mode:normal;opacity:.05}.intro .btn{width:100%}.say{padding-inline:16px}}
-@media(max-width:760px),(max-aspect-ratio:1/1){.name{font-size:min(27vw,20vh);line-height:.84}.name span{display:block}.name span+span+span,.name span+span{display:inline-block}.stage{height:460vh}}
-.calm .stage{height:auto}.calm .say{position:static;opacity:1;font-size:clamp(34px,6vw,64px);text-shadow:none;background:#000;padding:14px 18px}
+.stage{height:215vh;background:#0b0805;position:relative}
+.view{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#cdd2da;isolation:isolate}
+.one,.two{position:absolute;inset:0}.one{background:linear-gradient(#dadee4,#cdd2da)}
+.bld{position:absolute;width:142vw;max-width:none;left:-1vw;top:calc(18vh - 19.9vw);transform-origin:50% 73%;opacity:.28;transition:opacity 1.1s;will-change:transform}
+.lit .bld{opacity:1}.hit{animation:quake .5s}@keyframes quake{0%,100%{translate:0 0}15%{translate:0 9px}35%{translate:0 -6px}55%{translate:0 4px}75%{translate:0 -2px}}
+.name{position:absolute;inset:clamp(74px,11vh,112px) auto auto clamp(18px,4vw,48px);color:var(--ink);font-weight:800;font-stretch:75%;font-size:min(14.2vw,36vh);line-height:.86;letter-spacing:-.02em;white-space:nowrap;will-change:transform}
+.name span:first-child{display:block}.name span+span{display:inline-block}
+.mist{position:absolute;left:-30%;width:160%;height:34%;bottom:12%;background:radial-gradient(ellipse 30% 46% at 20% 60%,rgba(222,226,232,.85),transparent),radial-gradient(ellipse 34% 40% at 58% 50%,rgba(222,226,232,.7),transparent),radial-gradient(ellipse 24% 44% at 88% 60%,rgba(222,226,232,.8),transparent);animation:drift 26s linear infinite alternate}
+.mist+.mist{bottom:-2%;animation-duration:19s;animation-direction:alternate-reverse}@keyframes drift{from{transform:translateX(-14%)}to{transform:translateX(14%)}}
+.client{position:absolute;z-index:2;right:max(-2vw,-30px);bottom:0;height:min(89vh,1000px);aspect-ratio:1449/1452;will-change:transform;pointer-events:none;transform-origin:56% 100%}
+.client img{width:100%;height:100%;display:block;animation:rise 1s cubic-bezier(.15,.8,.2,1) both}
+@keyframes rise{0%{opacity:0;transform:translateY(9%) scale(1.05)}100%{opacity:1;transform:none}}
+.gav{position:absolute;z-index:1;left:27vw;bottom:9vh;width:min(36vw,560px);aspect-ratio:1/.52;opacity:0;filter:drop-shadow(0 24px 24px rgba(0,0,0,.35))}
+.gav img{position:absolute;display:block}.gav .blk{width:38%;left:-9%;bottom:0}.gav .ham{width:100%;left:0;bottom:25%;transform-origin:93% 47%}
+.gav u{position:absolute;left:-14%;bottom:2%;width:48%;aspect-ratio:3/1;border:4px solid #fff;border-radius:50%;opacity:0}
+.gav.go{animation:gin 2.6s both}.gav.go .ham{animation:ham 2.6s both}.gav.go u{animation:burst .9s 1.19s ease-out}
+@keyframes gin{0%{opacity:0;transform:translateY(60px)}13%,78%{opacity:1;transform:none}100%{opacity:0;transform:translateY(70px)}}
+@keyframes ham{0%{transform:rotate(6deg);animation-timing-function:cubic-bezier(.3,0,.3,1)}34%{transform:rotate(44deg);animation-timing-function:cubic-bezier(.7,0,1,.6)}46%{transform:rotate(0);animation-timing-function:ease-out}52%{transform:rotate(6deg);animation-timing-function:ease-in}58%{transform:rotate(0)}100%{transform:rotate(0)}}
+@keyframes burst{0%{opacity:.95;transform:scale(.7)}100%{opacity:0;transform:scale(3.4)}}
+.two{background:#0b0805;overflow:hidden;visibility:hidden}
+.two>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.rays{position:absolute;inset:-20%;background:repeating-conic-gradient(from 0deg at 50% 44%,rgba(255,190,96,.17) 0 5deg,transparent 9deg 17deg);-webkit-mask:radial-gradient(circle at 50% 44%,#000,transparent 62%);mask:radial-gradient(circle at 50% 44%,#000,transparent 62%);animation:ray 9s ease-in-out infinite alternate}
+@keyframes ray{from{transform:rotate(-3deg);opacity:.35}to{transform:rotate(4deg);opacity:1}}
+.lady{position:absolute;right:15vw;bottom:-7vh;height:98vh;aspect-ratio:697/1470;transform-origin:50% 100%;will-change:transform;filter:drop-shadow(0 0 50px rgba(255,170,70,.35))}
+.lady img{position:absolute;display:block}.lady .full{width:100%;height:100%}.lady .pan{left:80.3%;top:15.4%;width:19.7%;transform-origin:48% 2%;animation:sway 4.2s ease-in-out infinite;--r:2.4deg}
+.mote{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffcf87;opacity:0;animation:mote 9s linear infinite}@keyframes mote{20%,70%{opacity:.75}100%{opacity:0;transform:translate(60px,-34vh)}}
+.says{position:absolute;left:clamp(18px,4vw,48px);top:23vh;color:#fff;display:grid;gap:.06em;font-weight:700;font-stretch:75%;font-size:min(8vw,15vh);line-height:.98;width:52vw}
+.say{opacity:0;text-shadow:0 2px 26px rgba(20,8,0,.95),0 0 6px rgba(20,8,0,.6)}
+.shade{position:absolute;z-index:4;inset:auto 0 0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.8));pointer-events:none}
+.intro{position:absolute;z-index:5;max-width:none;inset:auto 0 clamp(26px,6vh,60px);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;color:#fff}
+.intro p{font-size:clamp(24px,3.1vw,40px);line-height:1.1;font-weight:600;font-stretch:85%}.intro div{display:flex;gap:10px}
+.off *{animation-play-state:paused!important}
+@media(max-width:760px),(max-aspect-ratio:1/1){.stage{height:auto}.view{position:relative;height:84vh;height:84svh;min-height:540px}
+.name{inset:70px 0 auto;text-align:center;font-size:min(27vw,16vh)}
+.bld{width:230vw;left:-65vw;top:calc(31vh - 32vw)}
+.client{height:min(52vh,122vw);right:auto;left:50%;margin-left:calc(min(52vh,122vw)*-.558)}
+.gav{z-index:3;left:14vw;bottom:16vh;width:56vw}
+.lady{right:6vw;bottom:-3vh;height:62vh}.says{top:78px;width:92vw;font-size:min(9.4vw,5.4vh);line-height:1.04}
+.intro{bottom:18px}.intro p{font-size:22px}.intro div{width:100%}.intro .btn{flex:1;padding-inline:10px}}
+.calm .stage{height:auto}.calm .view{position:relative}
 </style>
 <section class="stage" id="stage">
   <div class="view" id="view">
-    <h1 class="name" id="name"><span data-hi="हरदीप">Hardeep</span> <span data-hi="सिंह">Singh</span> <span data-hi="अप्पू">Appu</span></h1>
-    <canvas id="gl" role="img" aria-label="A domed courthouse in mist behind iron gates"></canvas>
-    <div class="shade" id="shade"></div>
-    <div class="grain"></div>
-    <div class="intro wrap" id="intro">
-      <p><span data-hi="अधिवक्ता">Advocate</span><br><span data-hi="दिल्ली उच्च न्यायालय">Delhi High Court</span></p>
-      <a class="btn" href="tel:+919911990007"><span data-hi="कॉल करें">Call</span>&nbsp;99119 90007</a>
+    <div class="one" id="one">
+      <h1 class="name" id="name"><span data-hi="हरदीप">Hardeep</span> <span data-hi="सिंह">Singh</span> <span data-hi="अप्पू">Appu</span></h1>
+      <img class="bld" id="bld" src="court.webp" alt="A domed sandstone courthouse in morning mist">
+      <i class="mist"></i><i class="mist"></i>
+      <div class="gav" id="gav" aria-hidden="true"><u></u><img class="blk" src="block.webp" alt=""><img class="ham" src="gavel.webp" alt=""></div>
+      <div class="client" id="me"><img src="portrait.webp" alt="Hardeep Singh Appu in a black turban, aviator glasses, black coat and white advocate's bands"></div>
     </div>
-    <p class="say" data-hi="विधिक सलाहकार">Legal advisor</p>
-    <p class="say" data-hi="पैरवी और मुक़दमेबाज़ी">Advocacy and litigation</p>
-    <p class="say" data-hi="न्याय के प्रति समर्पित">Dedicated to justice</p>
+    <div class="two" id="two">
+      <img id="hall" src="hall.webp" alt=""><i class="rays"></i>
+      <div class="lady" id="lady"><img class="full" src="lady.webp" alt="Bronze statue of Lady Justice, blindfolded, holding up the scales"><img class="pan" src="pan.webp" alt=""></div>
+      <div id="motes"></div>
+      <div class="says"><p class="say" data-hi="विधिक सलाहकार">Legal advisor</p><p class="say" data-hi="पैरवी और मुक़दमेबाज़ी">Advocacy and litigation</p><p class="say" data-hi="न्याय के प्रति समर्पित">Dedicated to justice</p></div>
+    </div>
+    <div class="shade"></div>
+    <div class="intro wrap">
+      <p><span data-hi="अधिवक्ता">Advocate</span><br><span data-hi="दिल्ली उच्च न्यायालय">Delhi High Court</span></p>
+      <div><a class="btn" href="tel:+919911990007"><span data-hi="कॉल करें">Call</span></a><a class="btn ico wapp" href="https://wa.me/919911990007" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a></div>
+    </div>
   </div>
 </section>
 
@@ -100,12 +137,11 @@ html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.22}
 .profile dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid #4a4a4a}
 .profile dt{color:#b5b5b5}.profile dd{font-weight:600}
 .blank{color:#b5b5b5;font-weight:400!important}
-.face{position:absolute;right:0;bottom:0;height:min(88%,940px);aspect-ratio:846/980;--x:62%;--y:26%;touch-action:pan-y}
-.face img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.face .bw{filter:grayscale(1) contrast(1.12) brightness(1.06)}
-.face .col{-webkit-mask:radial-gradient(circle 190px at var(--x) var(--y),#000 35%,transparent);mask:radial-gradient(circle 190px at var(--x) var(--y),#000 35%,transparent)}
+.face{position:absolute;right:0;bottom:0;width:min(54%,860px);height:calc(100% - 70px)}
+.face canvas,.avstill{position:absolute;inset:0;width:100%;height:calc(100% - 52px);display:block;object-fit:contain;cursor:grab;touch-action:pan-y}.face canvas:active{cursor:grabbing}
+.face p{position:absolute;inset:auto 0 18px;text-align:center;color:#c4c4c4;font-size:15px;pointer-events:none}
 .halo{position:absolute;right:-8%;bottom:6%;width:min(860px,70vw);aspect-ratio:1;background:radial-gradient(circle,#a4a7a9,#4b4d4f 42%,transparent 69%)}
-@media(max-width:860px){.profile .wrap{min-height:0;padding-block:88px 0}.profile .txt{width:100%}.face{position:relative;margin:28px 0 0 auto;height:auto;width:min(112%,560px);margin-right:-18px}.halo{width:120vw;right:-20%;bottom:0}}
+@media(max-width:860px){.profile .wrap{min-height:0;padding-block:88px 0}.profile .txt{width:100%}.face{position:relative;width:100%;height:min(124vw,640px);margin-top:16px}.halo{width:130vw;right:-15%;bottom:0}}
 </style>
 <section class="profile" id="profile">
   <div class="halo"></div>
@@ -121,26 +157,56 @@ html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.22}
       <div><dt data-hi="योग्यता">Qualifications</dt><dd class="blank" data-hi="जोड़ा जाना है">To be added</dd></div>
     </dl>
   </div></div>
-  <div class="face" id="face"><img class="bw" src="portrait.webp" alt="Hardeep Singh Appu in a black turban, aviator glasses, black coat and white advocate's bands"><img class="col" src="portrait.webp" alt=""></div>
+  <div class="face"><canvas id="av" tabindex="0" role="img" aria-label="3D bust of Hardeep Singh Appu. Use the left and right arrow keys to turn it."></canvas><p data-hi="घुमाने के लिए खींचें">Drag to turn</p></div>
 </section>
+
+<style>
+.serv{position:relative;color:#fff;padding-block:clamp(80px,11vw,140px);overflow:hidden;background:#0b0805}
+.serv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
+.serv::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#000,transparent 24%,transparent 76%,#000)}
+.serv>div{position:relative;z-index:2}
+.serv .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px}.serv .top p{max-width:54ch;color:#dccfbd;margin-top:14px}
+.arr{display:flex;gap:10px}.arr button{width:56px;height:56px;border:1.5px solid #e2b56b;border-radius:50%;background:none;color:#f0c987;font-size:19px;transition:background .25s,color .25s,scale .2s}.arr button:hover{background:#e2b56b;color:#160e06}.arr button:active{scale:.9}
+.reel{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(18px,calc(50vw - 180px)) 64px;perspective:1300px;scrollbar-width:none;outline-offset:-6px}.reel::-webkit-scrollbar{display:none}
+.card{flex:none;width:min(360px,80vw);min-height:510px;scroll-snap-align:center;position:relative}
+.card>div{height:100%;padding:28px;display:flex;flex-direction:column;background:linear-gradient(165deg,#3a2817,#190f07 62%);border:1px solid rgba(226,181,107,.38);transform:rotateY(calc(var(--k,0)*-38deg)) translateZ(calc(var(--m,0)*-190px));filter:brightness(calc(1 - var(--m,0)*.42));will-change:transform;position:relative;overflow:hidden}
+.card>div::after{content:"";position:absolute;inset:-40% -60%;background:linear-gradient(105deg,transparent 44%,rgba(255,214,150,.28) 50%,transparent 56%);transform:translateX(-60%);pointer-events:none}
+.card.on>div{border-color:#e2b56b;box-shadow:0 30px 80px rgba(226,160,70,.28)}.card.on>div::after{animation:sheen 1.3s .1s ease-out}@keyframes sheen{to{transform:translateX(60%)}}
+.card svg{width:150px;height:150px;fill:none;stroke:#f0c987;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin:0 0 18px -8px;overflow:visible}.card svg *{stroke-dasharray:1;stroke-dashoffset:1}
+.card.on svg *{animation:draw 1.6s cubic-bezier(.5,0,.2,1) forwards}.card.on svg .mv{animation:draw 1.6s forwards,sway 3.4s 1.7s ease-in-out infinite;transform-origin:var(--o,50% 50%)}
+.card h3{font-size:34px;line-height:1.05;font-stretch:78%;font-weight:700;margin-bottom:10px}.card p{color:#e6dccd;font-size:17px;line-height:1.5}
+.card small{display:flex;gap:10px;align-items:baseline;font-size:15px;line-height:1.4;color:#f0c987;margin-top:auto;padding-top:16px}
+.card button{margin-top:16px;min-height:46px;border:0;background:#e2b56b;color:#160e06;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .2s,letter-spacing .3s}.card button:hover{background:#ffd791}
+.dots{display:flex;justify-content:center;gap:8px}.dots i{width:9px;height:9px;border-radius:9px;background:#7c6646;transition:width .4s,background .4s}.dots .on{width:38px;background:#e2b56b}
+</style>
+<section class="serv" id="services"><img src="hall.webp" alt="" loading="lazy"><div>
+  <div class="wrap top"><div><h2 data-hi="परिवार और वैवाहिक मामले">Family and matrimonial matters</h2><p data-hi="हर मामला अलग होता है। यहाँ बताया गया है कि कौन सा क़ानून लागू होता है। यह सामान्य जानकारी है।">Every family is different. Here is what each kind of case means and the law it runs on. This is general information.</p></div>
+  <div class="arr"><button type="button" id="prev" aria-label="Previous service"><i class="fa-solid fa-arrow-left"></i></button><button type="button" id="next" aria-label="Next service"><i class="fa-solid fa-arrow-right"></i></button></div></div>
+  <div class="reel" id="reel" tabindex="0" role="group" aria-label="Services"></div><div class="dots" id="dots" aria-hidden="true"></div>
+</div></section>
 
 <style>
 .court{background:var(--white);color:var(--ink);padding-block:clamp(80px,12vw,150px)}
 .court .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:clamp(34px,5vw,64px)}
-.court details{border-top:2px solid var(--ink)}.court details:last-child{border-bottom:2px solid var(--ink)}
-.court summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0 10px;font-weight:700;font-size:clamp(28px,4.8vw,60px);line-height:1.1;font-stretch:75%;transition:font-stretch .45s cubic-bezier(.2,.8,.2,1),color .2s}
-.court summary::-webkit-details-marker{display:none}
-.court summary i{flex:none;width:26px;height:26px;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat;transition:transform .3s}
-.court summary:hover,.court [open] summary{color:var(--tape)}
-@media(min-width:900px){.court summary:hover,.court [open] summary{font-stretch:108%}}
-.court [open] i{transform:rotate(45deg)}
-.court details p{max-width:64ch;padding:2px 0 26px;font-size:18px}
+.files{display:flex;gap:8px;height:560px;perspective:1600px}
+.f{position:relative;flex:1 1 0;overflow:hidden;background:#111;color:#fff;border:0;padding:0;text-align:left;transition:flex-grow .8s cubic-bezier(.2,.8,.15,1),background .5s,height .7s cubic-bezier(.2,.8,.15,1);--x:50%;--y:50%}
+.f::before{content:"";position:absolute;inset:0;background:radial-gradient(circle 260px at var(--x) var(--y),rgba(255,255,255,.2),transparent);opacity:0;transition:opacity .3s}.f:hover::before{opacity:1}
+.f.on{flex-grow:5.4;background:var(--tape)}
+.f b{position:absolute;left:26px;bottom:26px;font-weight:700;font-stretch:75%;font-size:clamp(30px,3.1vw,42px);line-height:1;white-space:nowrap;transform-origin:0 100%;transform:translateX(46px) rotate(-90deg);transition:transform .8s cubic-bezier(.2,.8,.15,1),font-stretch .8s}
+.f.on b{transform:translateY(-138px);font-stretch:92%}
+.f span{position:absolute;left:26px;bottom:26px;height:118px;width:min(470px,74vw);font-size:18px;line-height:1.5;opacity:0;transform:translateY(24px);transition:opacity .2s,transform .2s}
+.f.on span{opacity:1;transform:none;transition:opacity .5s .4s,transform .6s .4s}
+.f svg{position:absolute;top:24px;right:24px;width:230px;height:230px;fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;transform-origin:100% 0;transform:scale(.24);transition:transform .8s cubic-bezier(.2,.8,.15,1),stroke-width .8s;overflow:visible}
+.f.on svg{transform:none;stroke-width:1.5}.f svg *{stroke-dasharray:1;stroke-dashoffset:0}
+.f.on svg *{animation:draw 1.5s .15s cubic-bezier(.5,0,.2,1) both}.f.on svg .mv{animation:draw 1.5s .15s both,sway 3s 1.7s ease-in-out infinite;transform-origin:var(--o,50% 50%)}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(var(--r,5deg))}70%{transform:rotate(calc(var(--r,5deg)*-1))}}
+@media(max-width:760px){.files{flex-direction:column;height:auto}.f{flex:none;height:74px;width:100%}.f.on{height:330px}.f b{bottom:auto;top:22px;left:20px;transform:none;font-size:30px}.f.on b{transform:translateY(120px)}.f span{left:20px;right:20px;width:auto;bottom:12px;height:138px;font-size:17px}.f svg{width:120px;height:120px;top:20px;right:20px;transform:scale(.3)}}
 @media(max-width:760px){.court .top{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="court" id="court"><div class="wrap">
   <div class="top"><h2 data-hi="हाई कोर्ट में किन मामलों की सुनवाई होती है">What the High Court hears</h2>
   <p data-hi="यह न्यायालय के बारे में सामान्य जानकारी है, विधिक सलाह नहीं। हर मामला अपने तथ्यों पर निर्भर करता है।">General information about the court, not legal advice. Every matter turns on its own facts.</p></div>
-  <div id="hears"></div>
+  <div class="files" id="hears"></div>
 </div></section>
 
 <style>
@@ -159,44 +225,120 @@ html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{line-height:1.22}
 </div></section>
 
 <style>
+.ask{background:var(--white);color:var(--ink);padding-block:clamp(80px,11vw,140px)}
+.ask .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:60px 90px;align-items:start}
+.ask h2{font-size:clamp(34px,4.6vw,58px);margin-bottom:26px}
+.docs{background:#0a0a0a;color:#fff;padding:clamp(24px,3vw,40px)}.docs h2{margin-bottom:10px}
+.docs label{display:flex;align-items:center;gap:16px;min-height:62px;border-bottom:1px solid #444;cursor:pointer;position:relative}
+.docs label>i:first-of-type{width:26px;text-align:center;font-size:21px;color:#e2b56b}.docs span{flex:1;line-height:1.35}
+.docs input{appearance:none;flex:none;width:28px;height:28px;border:2px solid #999;margin:0;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}.docs input::after{content:"";width:14px;height:7px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-2px) scale(0);transition:transform .25s cubic-bezier(.2,.9,.3,1.6)}
+.docs input:checked{background:var(--tape);border-color:var(--tape)}.docs input:checked::after{transform:rotate(-45deg) translate(1px,-2px) scale(1)}.docs input:checked~span{color:#a9a9a9;text-decoration:line-through;text-decoration-color:var(--tape);text-decoration-thickness:2px}
+.bar{height:6px;background:#333;margin:22px 0 10px}.bar i{display:block;height:100%;width:0;background:var(--tape);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.ask details{border-top:2px solid var(--ink)}.ask details:last-of-type{border-bottom:2px solid var(--ink)}
+.ask summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 0;font-weight:600;font-size:21px;line-height:1.3}.ask summary::-webkit-details-marker{display:none}.ask summary i{transition:transform .35s;color:var(--tape);font-size:20px}.ask [open] summary i{transform:rotate(45deg)}.ask details p{padding:0 40px 22px 0}.ask [open] p{animation:fold .4s}@keyframes fold{from{opacity:0;transform:translateY(-8px)}}
+@media(max-width:860px){.ask .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ask" id="ask"><div class="wrap">
+  <div class="docs"><h2 data-hi="काग़ज़ जो तैयार रखें">Papers to keep ready</h2><p data-hi="आपसी सहमति से तलाक़ के लिए आम तौर पर ये लगते हैं। जो मिल गया, उस पर टिक करें।">Usually needed for a mutual consent divorce. Tick what you have found.</p><div id="papers"></div><div class="bar"><i id="fillbar"></i></div><p id="count" role="status"></p></div>
+  <div><h2 data-hi="लोग अक्सर पूछते हैं">Questions people ask</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.query{background:#000;color:#fff;padding-block:clamp(80px,11vw,140px);overflow:hidden;position:relative}
+.query .cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px 80px;align-items:center}
+.query h2+p{margin-top:14px;color:#c9c9c9;max-width:52ch}
+.query form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;margin-top:38px}
+.query .full{grid-column:1/-1}
+.fld{position:relative}.fld label{position:absolute;left:0;top:17px;color:#c9c9c9;font-size:19px;pointer-events:none;transform-origin:0 0;transition:transform .3s cubic-bezier(.2,.8,.2,1),color .3s}
+.fld input,.fld textarea{width:100%;background:none;border:0;border-bottom:2px solid #6b6b6b;color:#fff;font:inherit;font-size:20px;padding:24px 0 10px;border-radius:0;outline:0;resize:none;display:block}
+.fld textarea{height:116px}.fld::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--tape);transform:scaleX(0);transform-origin:0 0;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fld:focus-within::after{transform:none}.fld:focus-within label,.fld :not(:placeholder-shown)+label{transform:translateY(-17px) scale(.76)}
+.fld.bad::after{transform:none}.fld.bad label{color:#ff9d96}
+.chips{border:0;margin:0;padding:0}.chips legend{padding:0;color:#c9c9c9;margin-bottom:10px}.chips div{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0}
+.chips span{display:flex;align-items:center;min-height:44px;padding:4px 16px;border:1.5px solid #6b6b6b;transition:background .25s,border-color .25s,transform .25s}
+.chips label:hover span{border-color:#fff}.chips input:checked+span{background:#fff;color:#000;border-color:#fff;transform:translateY(-3px)}.chips input:focus-visible+span{outline:3px solid var(--tape);outline-offset:3px}
+.query .acts{display:flex;flex-wrap:wrap;gap:12px}.query .btn.line{background:none;border:2px solid #fff}.query .btn.line:hover{background:#222}
+#said{min-height:1.6em;color:#fff}
+.ph{justify-self:center;width:min(318px,82vw);aspect-ratio:318/610;border-radius:46px;background:#1b1c1d;padding:11px;box-shadow:0 0 0 2px #4b4d4f,0 50px 90px rgba(168,32,31,.32);transform:perspective(1200px) rotateY(var(--ry,-14deg)) rotateX(var(--rx,5deg));transition:transform .35s ease-out;position:relative}
+.ph>div:first-child{height:100%;border-radius:36px;overflow:hidden;background:#d9dcdd;color:#0a0a0a;display:flex;flex-direction:column}
+.ph header{display:flex;align-items:center;gap:10px;background:#0a0a0a;color:#fff;padding:34px 16px 12px;font-weight:600;line-height:1.2}
+.ph header i,.caller i.pic{background:#a9adaf url(portrait.webp) 66% 0/190% no-repeat;border-radius:50%;display:block}
+.ph header i{width:42px;height:42px;flex:none}
+.ph .chat{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;min-height:0}
+.bub{background:#fff;border-radius:16px 16px 4px 16px;padding:12px 14px;font-size:15px;line-height:1.42;white-space:pre-wrap;overflow-wrap:anywhere;max-height:100%;overflow:hidden;transform-origin:100% 100%}
+.bub.pop{animation:pop .35s}.bub.go{animation:go .9s cubic-bezier(.5,-.3,.3,1)}
+@keyframes pop{50%{transform:scale(1.025)}}@keyframes go{40%{transform:translateY(-60px) scale(1.06)}70%{transform:translateY(8px) scale(.98)}100%{transform:none}}
+.stamp{position:absolute;left:50%;top:31%;translate:-50% 0;border:4px solid var(--tape);color:var(--tape);font-weight:800;font-stretch:80%;font-size:32px;line-height:1;padding:10px 14px 6px;white-space:nowrap;opacity:0;rotate:-11deg;pointer-events:none;background:rgba(255,255,255,.55)}
+.stamp.on{animation:stamp .5s cubic-bezier(.2,.9,.3,1.2) forwards}@keyframes stamp{0%{opacity:0;scale:2.6}60%{opacity:1;scale:.94}100%{opacity:1;scale:1}}
+@media(max-width:860px){.query .cols{grid-template-columns:minmax(0,1fr)}.ph{--ry:0deg;--rx:0deg}}@media(max-width:520px){.query form{grid-template-columns:minmax(0,1fr)}.query .acts .btn{width:100%}}
+</style>
+<section class="query" id="query"><div class="wrap cols">
+  <div>
+    <h2 data-hi="अपना सवाल सीधे फ़ोन पर भेजें">Send your query straight to his phone</h2>
+    <p data-hi="फ़ॉर्म भरें। आपका मैसेज तैयार होकर WhatsApp या SMS में खुलेगा, वहाँ बस Send दबाना है।">Fill this in and your message opens in WhatsApp or SMS, ready to go. You only press send.</p>
+    <form id="form" novalidate autocomplete="on">
+      <div class="fld"><input id="q-name" name="name" placeholder=" " autocomplete="name" maxlength="60"><label for="q-name" data-hi="आपका नाम">Your name</label></div>
+      <div class="fld"><input id="q-tel" name="tel" type="tel" inputmode="tel" placeholder=" " autocomplete="tel" maxlength="16"><label for="q-tel" data-hi="आपका फ़ोन नंबर">Your phone number</label></div>
+      <fieldset class="chips full"><legend data-hi="मामला किस बारे में है">What is it about</legend><div id="kinds"></div></fieldset>
+      <div class="fld full"><textarea id="q-msg" name="msg" placeholder=" " maxlength="600"></textarea><label for="q-msg" data-hi="थोड़े शब्दों में अपना सवाल लिखें">Your query, in a few lines</label></div>
+      <div class="acts full"><a class="btn ico wapp" id="wa" href="https://wa.me/919911990007" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span data-hi="WhatsApp पर भेजें">Send on WhatsApp</span></a><a class="btn ico line" id="sms" href="sms:+919911990007"><i class="fa-solid fa-comment-sms" aria-hidden="true"></i><span data-hi="SMS से भेजें">Send by SMS</span></a></div>
+      <p class="full" id="said" role="status"></p>
+    </form>
+  </div>
+  <div class="ph" id="ph" aria-hidden="true"><div><header><i></i><span data-hi="अधि. हरदीप सिंह अप्पू">Adv. Hardeep Singh Appu</span></header><div class="chat"><div class="bub" id="bub"></div></div></div><div class="stamp" id="stamp" data-hi="भेजने को तैयार">Ready to send</div></div>
+</div></section>
+
+<style>
 .contact{background:var(--tape);color:#fff;padding-block:clamp(80px,11vw,140px)}
-.contact .num{display:block;text-decoration:none;font-weight:800;font-stretch:75%;font-size:min(19vw,270px);line-height:.95;letter-spacing:-.02em;white-space:nowrap;margin:18px 0 26px;transition:font-stretch .6s cubic-bezier(.2,.8,.2,1)}
-@media(min-width:900px){.contact .num{font-size:min(17vw,236px)}.contact .num:hover{font-stretch:88%}}
-.contact .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px 60px;align-items:start}
+.contact{overflow:hidden;position:relative}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact .num{display:block;text-decoration:none;font-weight:800;font-stretch:75%;font-size:min(18.5vw,190px);line-height:.95;letter-spacing:-.02em;white-space:nowrap;margin:18px 0 26px}
+.contact .num span{display:inline-block;white-space:pre}
+.contact.live .num span{animation:dial .45s calc(var(--i)*.13s) cubic-bezier(.2,.9,.3,1.3) both,buzz 3s calc(1.7s + var(--i)*.012s) infinite}
+@keyframes dial{0%{opacity:0;transform:translateY(.5em) scale(.6)}100%{opacity:1;transform:none}}
+@keyframes buzz{0%,26%,100%{translate:0 0;rotate:0deg}2%,6%,10%,16%,20%,24%{translate:-.012em .01em;rotate:-1.6deg}4%,8%,12%,14%,18%,22%{translate:.012em -.01em;rotate:1.6deg}13%{translate:0 0;rotate:0deg}}
+.caller{position:relative;justify-self:center;width:min(330px,62vw);aspect-ratio:1;margin:30px 0}
+.caller u{position:absolute;inset:0;border:3px solid #fff;border-radius:50%;opacity:0}
+.contact.live .caller u{animation:wave 3s calc(1.7s + var(--i)*.38s) ease-out infinite}@keyframes wave{0%{transform:scale(1);opacity:.85}70%,100%{transform:scale(2.5);opacity:0}}
+.caller i.pic{position:absolute;inset:0;border:5px solid #fff}
+.caller a{position:absolute;right:-7%;bottom:-3%;width:31%;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--tape);display:grid;place-items:center;box-shadow:0 14px 30px rgba(0,0,0,.35);transition:scale .25s}.caller a:hover{scale:1.1}
+.caller svg{width:54%;fill:currentColor}.contact.live .caller svg{animation:ringer 3s 1.7s infinite}
+@keyframes ringer{0%,26%,100%{transform:none}2%,6%,10%,16%,20%,24%{transform:rotate(-17deg)}4%,8%,12%,18%,22%{transform:rotate(17deg)}14%{transform:none}}
+.contact .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px 48px;align-items:start}
 .contact .acts{display:flex;flex-wrap:wrap;gap:12px}
 .contact .btn{background:#fff;color:var(--ink)}.contact .btn:hover{background:#e4e4e2}
-.contact .btn::after{border-color:#fff}.contact .btn.line{background:none;color:#fff;border:2px solid #fff}.contact .btn.line:hover{background:rgba(0,0,0,.2)}
+.contact .btn::after{border-color:#fff}.contact .btn.wapp{background:#128c4b;color:#fff}.contact .btn.wapp:hover{background:#0f7a41}.contact .btn.line{background:none;color:#fff;border:2px solid #fff}.contact .btn.line:hover{background:rgba(0,0,0,.2)}
 .contact ul{padding-left:1.1em}.contact li{margin-top:6px}.contact h3{font-size:22px;line-height:1.3}
-footer{background:#000;color:#c4c4c4;padding-block:48px 120px;font-size:15px}
+footer{background:#000;color:#c4c4c4;padding-block:48px 60px;font-size:15px}
 footer .wrap{display:grid;gap:16px}footer p{max-width:86ch}footer b{color:#fff;font-size:18px}
-@media(max-width:760px){.contact .row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.contact .cols,.contact .row{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="contact" id="contact"><div class="wrap">
+<section class="contact" id="contact"><div class="wrap cols"><div>
   <h2 data-hi="अधिवक्ता से बात करें">Speak to the advocate</h2>
-  <a class="num" href="tel:+919911990007">99119 90007</a>
+  <a class="num" id="num" href="tel:+919911990007" aria-label="99119 90007">99119 90007</a>
   <div class="row">
-    <div class="acts"><a class="btn" href="tel:+919911990007" data-hi="अभी कॉल करें">Call now</a><button class="btn line" id="copy" type="button" data-hi="नंबर कॉपी करें">Copy number</button></div>
+    <div class="acts"><a class="btn" href="tel:+919911990007" data-hi="अभी कॉल करें">Call now</a><a class="btn ico wapp" href="https://wa.me/919911990007" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>WhatsApp</span></a><button class="btn line" id="copy" type="button" data-hi="नंबर कॉपी करें">Copy number</button></div>
     <div><h3 data-hi="कॉल से पहले ये पास रखें">Keep these near you when you call</h3>
       <ul><li data-hi="कोई भी नोटिस, FIR, आदेश या फ़ैसला जो आपको मिला हो">Any notice, FIR, order or judgment you have received</li>
       <li data-hi="केस नंबर और अदालत का नाम, अगर मामला चल रहा है">The case number and court, if a case is already running</li>
       <li data-hi="अगली तारीख़ और मुख्य घटनाओं की तारीख़ें">The next date, and the dates of the main events</li></ul></div>
-  </div>
+  </div></div>
+  <div class="caller"><u style="--i:0"></u><u style="--i:1"></u><u style="--i:2"></u><i class="pic"></i><a href="tel:+919911990007" aria-label="Call 99119 90007"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.3 0 .7-.2 1z"/></svg></a></div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <b data-hi="अधिवक्ता हरदीप सिंह अप्पू, दिल्ली उच्च न्यायालय">Advocate Hardeep Singh Appu, Delhi High Court</b>
   <p id="disc" data-hi="भारतीय विधिज्ञ परिषद (Bar Council of India) के नियम अधिवक्ताओं को विज्ञापन करने या काम माँगने की अनुमति नहीं देते। यह वेबसाइट केवल जानकारी के लिए है। यहाँ कुछ भी विधिक सलाह, विज्ञापन या काम का आग्रह नहीं है, और इसे पढ़ने से अधिवक्ता और मुवक्किल का संबंध नहीं बनता।">The rules of the Bar Council of India do not permit advocates to advertise or solicit work. This website is for information only. Nothing here is legal advice, an advertisement or an invitation to engage, and reading it does not create an advocate and client relationship.</p>
-  <p data-hi="पहले दृश्य की इमारत एक कल्पित चित्रण है, दिल्ली उच्च न्यायालय की असली इमारत नहीं।">The courthouse in the opening scene is an artist's impression, not the Delhi High Court building.</p>
+  <p data-hi="इमारत, मूर्ति और हॉल की तस्वीरें कंप्यूटर से बनी हैं। ये दिल्ली उच्च न्यायालय की असली इमारत नहीं दिखातीं।">The courthouse, statue and hall pictures are computer-made. They do not show the Delhi High Court building.</p>
 </div></footer>
 
 <style>
-.note{position:fixed;z-index:30;inset:auto 0 0;background:var(--white);color:var(--ink);transform:translateY(110%);transition:transform .5s;visibility:hidden}
-.note.on{transform:none;visibility:visible}
-.note .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;font-size:15px;line-height:1.4}
-.note button{flex:none;min-height:44px;font-size:16px}
+.float{position:fixed;z-index:25;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#128c4b;color:#fff;display:grid;place-items:center;font-size:34px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4);transform:scale(0);transition:transform .45s cubic-bezier(.2,.9,.3,1.4)}
+.float.on{transform:none}.float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #21b765;animation:wave 2.8s ease-out infinite}.float:hover{background:#0f7a41}
 </style>
-<div class="note" id="note" role="region" aria-label="Disclaimer"><div class="wrap"><p data-hi="यह वेबसाइट केवल जानकारी के लिए है, विज्ञापन या विधिक सलाह नहीं। आप यह जानकारी अपनी इच्छा से देख रहे हैं।">This site is for information only. It is not advertising or legal advice, and you are viewing it of your own accord.</p><button class="btn" id="ok" type="button" data-hi="समझ गया">I understand</button></div></div>
+<a class="float" id="float" href="https://wa.me/919911990007" target="_blank" rel="noopener" aria-label="WhatsApp 99119 90007"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
 <script>
 {
@@ -208,6 +350,7 @@ const hears=[
 ['Appeals and revisions','अपील और पुनरीक्षण','Many orders and judgments of the district, sessions and family courts of Delhi can be challenged here, within fixed time limits.','दिल्ली की ज़िला, सत्र और पारिवारिक अदालतों के कई आदेशों और फ़ैसलों को यहाँ तय समय सीमा के भीतर चुनौती दी जा सकती है।'],
 ['High-value civil suits','बड़ी राशि के दीवानी मुक़दमे','Unlike most High Courts, Delhi tries civil suits itself. It hears those valued above ₹2 crore.','ज़्यादातर हाई कोर्ट के उलट, दिल्ली हाई कोर्ट दीवानी मुक़दमे ख़ुद भी सुनता है। यह ₹2 करोड़ से ऊपर के मुक़दमे सुनता है।'],
 ['Arbitration matters','मध्यस्थता के मामले','The court can appoint arbitrators, protect assets while an arbitration is pending and hear challenges to awards.','अदालत मध्यस्थ नियुक्त कर सकती है, मध्यस्थता के दौरान संपत्ति की सुरक्षा का आदेश दे सकती है और अवॉर्ड के ख़िलाफ़ चुनौती सुन सकती है।']];
+const icons=[`<path pathLength='1' d='M28 14h48l16 16v76H28z'/><path pathLength='1' d='M76 14v16h16M40 44h38M40 56h38M40 68h24'/><circle class='mv' pathLength='1' cx='76' cy='86' r='11'/><path pathLength='1' d='M70 95l-5 17 11-6 11 6-5-17'/>`, `<circle pathLength='1' cx='30' cy='74' r='20'/><circle pathLength='1' cx='30' cy='74' r='13'/><path pathLength='1' d='M46 62l8-8M57 51l6-5M66 43l7-4'/><path class='mv' style='--r:14deg;--o:80px 44px' pathLength='1' d='M79 45a20 20 0 1 1-4 24M82 51a13 13 0 1 1-1 16'/>`, `<path pathLength='1' d='M26 14h50l16 16v76H26z'/><path pathLength='1' d='M38 40h42M38 52h42M38 64h42M38 76h26'/><path class='mv' style='--r:3deg' pathLength='1' d='M14 98L106 24'/><path pathLength='1' d='M18 104l92-74'/>`, `<path pathLength='1' d='M12 106h22V86h22V66h22V46h24'/><path class='mv' style='--r:4deg' pathLength='1' d='M18 66L70 18M70 18H50M70 18v20'/><path pathLength='1' d='M12 114h96'/>`, `<circle pathLength='1' cx='60' cy='60' r='46'/><circle pathLength='1' cx='60' cy='60' r='38'/><path class='mv' style='--r:8deg' pathLength='1' d='M44 38h32M44 50h32M44 38c26 0 26 24 0 24l24 24'/>`, `<path class='mv' style='--r:7deg;--o:60px 30px' pathLength='1' d='M20 34L100 26'/><path pathLength='1' d='M60 18v84M40 106h40'/><path pathLength='1' d='M20 34L8 68h24zM100 26L88 60h24z'/><path pathLength='1' d='M8 68a12 10 0 0 0 24 0M88 60a12 10 0 0 0 24 0'/>`];
 const steps=[
 ['Consultation','परामर्श','You explain what happened. The papers are read and the possible remedies are set out.','आप पूरी बात बताते हैं। काग़ज़ पढ़े जाते हैं और संभावित क़ानूनी रास्ते समझाए जाते हैं।'],
 ['Drafting','मसौदा','The petition is written, with its supporting affidavit and documents. You sign the vakalatnama.','याचिका, शपथपत्र और दस्तावेज़ तैयार होते हैं। आप वकालतनामे पर हस्ताक्षर करते हैं।'],
@@ -215,19 +358,36 @@ const steps=[
 ['First listing','पहली सुनवाई','The case appears on the cause list. The judge may issue notice to the other side or pass an interim order.','मामला कॉज़ लिस्ट में आता है। जज दूसरे पक्ष को नोटिस दे सकते हैं या अंतरिम आदेश दे सकते हैं।'],
 ['Hearings','बहस','Both sides file their replies and argue. This can take one date or many.','दोनों पक्ष जवाब दाख़िल करते हैं और बहस करते हैं। इसमें एक तारीख़ लग सकती है या कई।'],
 ['Judgment','फ़ैसला','The court decides. The order is uploaded, and any further remedy has its own time limit.','अदालत फ़ैसला देती है। आदेश अपलोड होता है, और आगे के हर रास्ते की अपनी समय सीमा होती है।']];
-$('hears').innerHTML=hears.map((h,i)=>`<details name="h"${i?'':' open'}><summary><span data-hi="${h[1]}">${h[0]}</span><i></i></summary><p data-hi="${h[3]}">${h[2]}</p></details>`).join('');
+$('hears').innerHTML=hears.map((h,i)=>`<button type="button" class="f${i?'':' on'}" aria-expanded="${!i}"><svg viewBox="0 0 120 120" aria-hidden="true">${icons[i]}</svg><b data-hi="${h[1]}">${h[0]}</b><span data-hi="${h[3]}">${h[2]}</span></button>`).join('');
+const services=[
+['Mutual consent divorce','आपसी सहमति से तलाक़','Both spouses agree to part and settle maintenance, custody and property together. Two motions are filed in court.','दोनों पति-पत्नी अलग होने पर सहमत होते हैं और गुज़ारा, बच्चे और संपत्ति मिलकर तय करते हैं। अदालत में दो मोशन होते हैं।','Hindu Marriage Act, Section 13B','हिंदू विवाह अधिनियम, धारा 13B',`<circle pathLength="1" cx="46" cy="66" r="28"/><circle pathLength="1" cx="76" cy="66" r="28"/><path pathLength="1" d="M38 40l8-16 8 16M34 30h24"/>`],
+['Contested divorce','विवादित तलाक़','One spouse asks for divorce on a legal ground such as cruelty, desertion or adultery, and proves it with evidence.','एक पक्ष क्रूरता, परित्याग या व्यभिचार जैसे क़ानूनी आधार पर तलाक़ माँगता है और उसे सबूत से साबित करता है।','Hindu Marriage Act, Section 13','हिंदू विवाह अधिनियम, धारा 13',`<path pathLength="1" d="M56 26a34 34 0 1 0 0 68"/><path class="mv" style="--r:5deg" pathLength="1" d="M66 26a34 34 0 1 1 0 68"/><path pathLength="1" d="M61 14l-8 24 14 18-14 20 8 28"/>`],
+['Annulment of marriage','विवाह को शून्य घोषित कराना','The court declares that a marriage was void, or sets aside one that was entered through fraud, force or without valid consent.','अदालत विवाह को शून्य घोषित करती है, या धोखे, दबाव या बिना सही सहमति के हुए विवाह को रद्द करती है।','Hindu Marriage Act, Sections 11 and 12','हिंदू विवाह अधिनियम, धारा 11 और 12',`<path pathLength="1" d="M24 16h72v88H24z"/><path pathLength="1" d="M38 36h44M38 50h44M38 64h26"/><circle pathLength="1" cx="78" cy="82" r="13"/><path class="mv" style="--r:6deg;--o:78px 82px" pathLength="1" d="M68 72l20 20M88 72L68 92"/>`],
+['Judicial separation','न्यायिक पृथक्करण','The marriage continues in law, but the spouses are no longer bound to live together.','विवाह क़ानूनन बना रहता है, पर पति-पत्नी साथ रहने के लिए बाध्य नहीं रहते।','Hindu Marriage Act, Section 10','हिंदू विवाह अधिनियम, धारा 10',`<path pathLength="1" d="M52 100H16V54l36-30z"/><path pathLength="1" d="M68 100h36V54L68 24z"/><path pathLength="1" d="M28 100V74h12v26M80 100V74h12v26"/><path pathLength="1" d="M60 12v96"/>`],
+['Child custody','बच्चे की कस्टडी','Who the child lives with, who decides and when the other parent visits. The welfare of the child comes first.','बच्चा किसके साथ रहेगा, फ़ैसले कौन लेगा और दूसरा माता-पिता कब मिलेगा। बच्चे का हित सबसे ऊपर है।','Guardians and Wards Act, 1890','संरक्षक और प्रतिपाल्य अधिनियम, 1890',`<circle pathLength="1" cx="42" cy="30" r="13"/><path pathLength="1" d="M18 104V72c0-16 10-24 24-24s24 8 24 24v32"/><circle class="mv" style="--r:7deg" pathLength="1" cx="86" cy="60" r="9"/><path pathLength="1" d="M70 104V90c0-10 6-16 16-16s16 6 16 16v14M62 80l12 8"/>`],
+['Maintenance','गुज़ारा भत्ता','Monthly support for a spouse, children or parents who cannot support themselves, including support while the case is running.','पति या पत्नी, बच्चों या माता-पिता के लिए मासिक सहायता, जो ख़ुद गुज़ारा नहीं कर सकते। केस चलने के दौरान भी मिल सकती है।','BNSS, Section 144 (earlier CrPC 125)','BNSS, धारा 144 (पहले CrPC 125)',`<circle class="mv" style="--r:9deg" pathLength="1" cx="62" cy="38" r="24"/><path pathLength="1" d="M52 28h20M52 36h20M52 28c14 0 14 15 0 15l13 12"/><path pathLength="1" d="M10 80h18l18-6c10-3 16 4 10 9l-14 6M42 89l40-15c9-3 14 6 6 11L52 106H10"/>`],
+['Dowry and cruelty cases','दहेज और क्रूरता के मामले','Complaints of cruelty by a husband or his relatives, and the defence, bail and quashing matters that go with them.','पति या उसके रिश्तेदारों की क्रूरता की शिकायतें, और उनसे जुड़े बचाव, ज़मानत और FIR रद्द कराने के मामले।','BNS, Section 85 (earlier IPC 498A)','BNS, धारा 85 (पहले IPC 498A)',`<path pathLength="1" d="M60 10l40 14v30c0 28-16 44-40 56-24-12-40-28-40-56V24z"/><path class="mv" style="--r:4deg" pathLength="1" d="M42 58l13 14 24-28"/>`],
+['NRI and foreign divorce','NRI और विदेशी तलाक़','When one spouse lives abroad, or a foreign court has already passed a decree and its effect in India has to be decided.','जब एक पक्ष विदेश में रहता हो, या विदेशी अदालत फ़ैसला दे चुकी हो और भारत में उसका असर तय करना हो।','Civil Procedure Code, Section 13','सिविल प्रक्रिया संहिता, धारा 13',`<circle pathLength="1" cx="56" cy="64" r="40"/><path pathLength="1" d="M16 64h80M56 24c-24 24-24 56 0 80M56 24c24 24 24 56 0 80"/><path class="mv" style="--r:8deg;--o:90px 26px" pathLength="1" d="M74 34l32-20-10 34-8-12z"/>`]];
+$('reel').innerHTML=services.map((s,i)=>`<article class="card"><div><svg viewBox="0 0 120 120" aria-hidden="true">${s[6]}</svg><h3 data-hi="${s[1]}">${s[0]}</h3><p data-hi="${s[3]}">${s[2]}</p><small><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><span data-hi="${s[5]}">${s[4]}</span></small><button type="button" data-k="${i}"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span data-hi="इस बारे में पूछें">Ask about this</span></button></div></article>`).join('');
+$('dots').innerHTML=services.map(()=>'<i></i>').join('');
+const papers=[['fa-certificate','Marriage certificate or wedding card','विवाह प्रमाणपत्र या शादी का कार्ड'],['fa-images','Two wedding photographs of the couple','शादी की दो संयुक्त तस्वीरें'],['fa-id-card','Aadhaar or other identity proof of both','दोनों का आधार या अन्य पहचान पत्र'],['fa-house','Current address proof of both','दोनों का वर्तमान पते का प्रमाण'],['fa-user','Passport-size photographs of both','दोनों की पासपोर्ट साइज़ तस्वीरें'],['fa-file-lines','Any earlier notice, order or settlement','पहले का कोई नोटिस, आदेश या समझौता']];
+$('papers').innerHTML=papers.map((d,i)=>`<label><input type="checkbox" id="d-${i}"><i class="fa-solid ${d[0]}" aria-hidden="true"></i><span data-hi="${d[2]}">${d[1]}</span></label>`).join('');
+const faq=[
+['How long does a mutual consent divorce take?','आपसी सहमति से तलाक़ में कितना समय लगता है?','The law speaks of one year of living apart before filing, and six months between the first and second motions. Courts can waive these periods in suitable cases, so the time depends on your facts.','क़ानून में केस दायर करने से पहले एक साल अलग रहने और दोनों मोशन के बीच छह महीने की बात है। उचित मामलों में अदालत ये अवधि माफ़ कर सकती है, इसलिए समय आपके तथ्यों पर निर्भर है।'],
+['We married in another city. Can the case be filed in Delhi?','शादी दूसरे शहर में हुई थी। क्या केस दिल्ली में हो सकता है?','Often, yes. Section 19 of the Hindu Marriage Act looks at where the marriage took place, where the other spouse lives, where you last lived together and, for a wife who files, where she lives now.','अक्सर हाँ। हिंदू विवाह अधिनियम की धारा 19 देखती है कि शादी कहाँ हुई, दूसरा पक्ष कहाँ रहता है, आप आख़िरी बार साथ कहाँ रहे, और अगर पत्नी केस करे तो वह अभी कहाँ रहती है।'],
+['Is it Section 498A or Section 85 now?','अब धारा 498A है या धारा 85?','Offences from 1 July 2024 fall under Section 85 of the Bharatiya Nyaya Sanhita. Older cases continue under Section 498A of the Indian Penal Code.','1 जुलाई 2024 से हुए अपराध भारतीय न्याय संहिता की धारा 85 में आते हैं। पुराने मामले भारतीय दंड संहिता की धारा 498A में ही चलते हैं।'],
+['Do I have to attend every date?','क्या हर तारीख़ पर आना ज़रूरी है?','Not always. An advocate can appear for you on many dates, but the court can ask you to be present, for example to record your statement.','हमेशा नहीं। कई तारीख़ों पर अधिवक्ता आपकी ओर से पेश हो सकते हैं, पर अदालत आपको बुला सकती है, जैसे बयान दर्ज कराने के लिए।']];
+$('faq').innerHTML=faq.map((q,i)=>`<details name="q"${i?'':' open'}><summary><span data-hi="${q[1]}">${q[0]}</span><i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p data-hi="${q[3]}">${q[2]}</p></details>`).join('');
 $('steps').insertAdjacentHTML('beforeend',steps.map(s=>`<li><h3 data-hi="${s[1]}">${s[0]}</h3><p data-hi="${s[3]}">${s[2]}</p></li>`).join(''));
 
 /* language */
 const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 const tr=[...document.querySelectorAll('[data-hi]')];tr.forEach(e=>e.dataset.en=e.textContent);
 const setLang=l=>{document.documentElement.lang=l;tr.forEach(e=>e.textContent=e.dataset[l]);const b=$('lang');b.textContent=l==='hi'?'English':'हिन्दी';b.lang=l==='hi'?'en':'hi';b.setAttribute('aria-label',l==='hi'?'View in English':'हिन्दी में देखें')};
-$('lang').onclick=()=>{const l=document.documentElement.lang==='hi'?'en':'hi';setLang(l);store.set('lang',l)};
-if(store.get('lang')==='hi')setLang('hi');
+$('lang').onclick=()=>{const l=document.documentElement.lang==='hi'?'en':'hi';setLang(l);write();window.countPapers();store.set('lang',l)};
 
-/* disclaimer and copy */
-if(!store.get('ok'))setTimeout(()=>{$('note').classList.add('on');$('intro').style.setProperty('--note',$('note').offsetHeight-14+'px')},4200);
-$('ok').onclick=()=>{$('note').classList.remove('on');$('intro').style.setProperty('--note','0px');store.set('ok','1')};
+
+/* copy */
 $('copy').onclick=async e=>{const b=e.currentTarget,hi=document.documentElement.lang==='hi';let t;try{await navigator.clipboard.writeText('+919911990007');t=hi?'नंबर कॉपी हो गया':'Number copied'}catch{t='99119 90007'}b.textContent=t;setTimeout(()=>b.textContent=b.dataset[document.documentElement.lang],2200)};
 
 /* the gavel on every button strikes on hover, touch and keyboard focus */
@@ -237,35 +397,79 @@ document.querySelectorAll('.btn').forEach(b=>{const hit=()=>{b.classList.remove(
 
 /* scroll-linked parts */
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-if(calm){document.documentElement.classList.add('calm');document.querySelectorAll('.say').forEach(e=>$('stage').append(e))}
+if(calm){document.documentElement.classList.add('calm')}
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
-const says=[...document.querySelectorAll('.say')],win=[[.17,.24,.33,.38],[.42,.48,.55,.6],[.8,.88,2,3]];
-let target=0;
-const face=$('face');let touched=false;
-face.addEventListener('pointermove',e=>{const r=face.getBoundingClientRect();touched=true;face.style.setProperty('--x',e.clientX-r.left+'px');face.style.setProperty('--y',e.clientY-r.top+'px')});
+
+
+/* case files: hover, tap or let them open in turn */
+const fs=[...document.querySelectorAll('.f')];let idle=true,cur=0,seenF=false;
+const openF=i=>{cur=i;fs.forEach((f,k)=>{f.classList.toggle('on',k===i);f.setAttribute('aria-expanded',k===i)})};
+fs.forEach((f,i)=>{f.onclick=()=>{idle=false;openF(i)};f.onfocus=()=>{if(f.matches(':focus-visible')){idle=false;openF(i)}};
+  f.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){idle=false;openF(i)}});
+  f.addEventListener('pointermove',e=>{const r=f.getBoundingClientRect();f.style.setProperty('--x',e.clientX-r.left+'px');f.style.setProperty('--y',e.clientY-r.top+'px')})});
+const watch=(el,fn,th=.35)=>new IntersectionObserver(e=>fn(e[e.length-1].isIntersecting),{threshold:th}).observe(el);
+watch($('hears'),v=>seenF=v);
+if(!calm&&innerWidth>760)setInterval(()=>{if(idle&&seenF)openF((cur+1)%fs.length)},4200);
+
+/* the number dials itself, then rings */
+$('num').innerHTML=[...'99119 90007'].map((c,i)=>`<span style="--i:${i}" aria-hidden="true">${c}</span>`).join('');
+watch($('contact'),v=>$('contact').classList.toggle('live',v),.2);
+
+/* query form: the message is written live on the phone, then opens in WhatsApp or SMS */
+const kinds=[...services.map(s=>[s[0],s[1]]),['High Court matter','हाई कोर्ट का मामला'],['Something else','कुछ और']];
+$('kinds').innerHTML=kinds.map((k,i)=>`<label><input type="radio" name="kind" id="k-${i}" value="${i}"><span data-hi="${k[1]}">${k[0]}</span></label>`).join('');
+const hi=()=>document.documentElement.lang==='hi',val=i=>$(i).value.trim(),okTel=v=>/^\+?[\d\s-]{10,16}$/.test(v)&&v.replace(/\D/g,'').length>=10;
+const kind=()=>{const c=document.querySelector('[name=kind]:checked');return c?kinds[c.value][hi()?1:0]:''};
+function compose(blank){const d=blank?'…':'',L=hi()?['वेबसाइट से सवाल','नाम','फ़ोन','विषय']:['Query from your website','Name','Phone','About'];
+  return `${L[0]}\n\n${L[1]}: ${val('q-name')||d}\n${L[2]}: ${val('q-tel')||d}`+(kind()||blank?`\n${L[3]}: ${kind()||d}`:'')+`\n\n${val('q-msg')||d}`}
+const ready=()=>val('q-name').length>1&&okTel(val('q-tel'))&&val('q-msg').length>4;
+function write(){const b=$('bub');b.textContent=compose(true);b.scrollTop=1e4;b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');
+  const m=encodeURIComponent(compose());$('wa').href='https://wa.me/919911990007?text='+m;$('sms').href='sms:+919911990007?&body='+m;
+  $('stamp').classList.toggle('on',ready());document.querySelectorAll('.fld.bad').forEach(f=>check(f))}
+const rules={'q-name':v=>v.length>1,'q-tel':okTel,'q-msg':v=>v.length>4};
+const check=f=>{const e=f.firstElementChild,good=rules[e.id](e.value.trim());f.classList.toggle('bad',!good);e.setAttribute('aria-invalid',!good);return good};
+$('form').addEventListener('input',write);$('form').addEventListener('submit',e=>{e.preventDefault();$('wa').click()});
+for(const id of['wa','sms'])$(id).addEventListener('click',e=>{const bad=[...document.querySelectorAll('.fld')].filter(f=>!check(f));
+  if(bad.length){e.preventDefault();bad[0].firstElementChild.focus();$('said').textContent=hi()?'नाम, 10 अंकों का फ़ोन नंबर और अपना सवाल भरें।':'Add your name, a 10-digit phone number and your query.';return}
+  const b=$('bub');b.classList.remove('go','pop');void b.offsetWidth;b.classList.add('go');
+  $('said').textContent=id==='wa'?(hi()?'WhatsApp खुल रहा है। मैसेज पहुँचाने के लिए वहाँ Send दबाएँ।':'WhatsApp is opening. Press send there to deliver your query.'):(hi()?'SMS ऐप खुल रहा है। मैसेज पहुँचाने के लिए वहाँ Send दबाएँ।':'Your SMS app is opening. Press send there to deliver your query.')});
+if(matchMedia('(hover:hover)').matches&&!calm)$('query').addEventListener('pointermove',e=>{const s=$('ph').style;s.setProperty('--ry',(e.clientX/innerWidth-.5)*-26+'deg');s.setProperty('--rx',(e.clientY/innerHeight-.5)*12+'deg')});
+
+/* services: cards turn in space as the row is scrolled */
+{const reel=$('reel'),cards=[...reel.children],dots=[...$('dots').children];let q=false,act=-1;
+const lay=()=>{q=false;const mid=reel.scrollLeft+reel.clientWidth/2,pos=cards.map(c=>(c.offsetLeft+c.offsetWidth/2-mid)/(c.offsetWidth+26));let b=0;pos.forEach((k,i)=>{if(Math.abs(k)<Math.abs(pos[b]))b=i});
+  cards.forEach((c,i)=>{const k=clamp(pos[i],-1.6,1.6);c.style.setProperty('--k',calm?0:k.toFixed(3));c.style.setProperty('--m',Math.min(1,Math.abs(k)).toFixed(3))});
+  if(b!==act){act=b;cards.forEach((c,i)=>c.classList.toggle('on',i===b));dots.forEach((d,i)=>d.classList.toggle('on',i===b))}};
+const go=i=>{const c=cards[clamp(i,0,cards.length-1)];reel.scrollTo({left:c.offsetLeft+c.offsetWidth/2-reel.clientWidth/2,behavior:calm?'auto':'smooth'})};
+reel.addEventListener('scroll',()=>{if(!q){q=true;requestAnimationFrame(lay)}},{passive:true});addEventListener('resize',lay);
+$('prev').onclick=()=>go(act-1);$('next').onclick=()=>go(act+1);
+reel.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(act+d)}});
+cards.forEach((c,i)=>c.addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('k-'+b.dataset.k).checked=true;write();$('query').scrollIntoView({behavior:calm?'auto':'smooth'})}else if(i!==act)go(i)}));
+lay();watch(reel,v=>{if(v&&!reel.dataset.s){reel.dataset.s=1;if(!calm&&reel.scrollLeft<5)go(1)}},.4)}
+/* papers checklist, remembered in this browser */
+{const box=papers.map((_,i)=>$('d-'+i)),saved=(store.get('papers')||'').split('');box.forEach((b,i)=>b.checked=saved[i]==='1');
+window.countPapers=()=>{const n=box.filter(b=>b.checked).length;$('fillbar').style.width=n/box.length*100+'%';$('count').textContent=hi()?`${box.length} में से ${n} तैयार`:`${n} of ${box.length} ready`};
+$('papers').addEventListener('change',()=>{store.set('papers',box.map(b=>+b.checked).join(''));window.countPapers()})}
+/* floating WhatsApp button appears after the banner, except over the form */
+{let past=false,form=false;const f=()=>$('float').classList.toggle('on',past&&!form);new IntersectionObserver(e=>{past=!e[0].isIntersecting;f()},{threshold:0}).observe($('stage'));new IntersectionObserver(e=>{form=e[0].isIntersecting;f()},{threshold:.15}).observe($('query'))}
+$('motes').innerHTML=Array.from({length:16},(_,i)=>`<i class="mote" style="left:${(i*37)%100}%;top:${35+(i*23)%60}%;animation-delay:${-i*.57}s"></i>`).join('');
+const hot=self.claude?.hot;hot?.snapshot?.(()=>({q:['q-name','q-tel','q-msg'].map(i=>$(i).value),k:document.querySelector('[name=kind]:checked')?.value}));
+hot?.ready?.(d=>{if(d?.q){['q-name','q-tel','q-msg'].forEach((i,n)=>$(i).value||=d.q[n]);if(d.k)$('k-'+d.k).checked=true;write()}});
 function onScroll(){
-  const st=$('stage'),r=st.getBoundingClientRect(),H=innerHeight;
-  target=calm?0:clamp(-r.top/(r.height-H));
-  $('nav').classList.toggle('dark',!calm&&target>.27);
-  $('nav').classList.toggle('solid',r.bottom<80);
-  const o=$('steps').getBoundingClientRect();
-  $('steps').style.setProperty('--d',calm?'100%':clamp((H*.72-o.top)/o.height)*100+'%');
-  if(!touched&&!calm){const f=face.getBoundingClientRect(),k=clamp((H-f.top)/(H+f.height));face.style.setProperty('--x',40+k*34+'%');face.style.setProperty('--y',88-k*98+'%')}
+  $('nav').classList.toggle('solid',$('stage').getBoundingClientRect().bottom<80);
+  const H=innerHeight,o=$('steps').getBoundingClientRect();
+  if(o.top<H&&o.bottom>0||calm)$('steps').style.setProperty('--d',calm?'100%':clamp((H*.72-o.top)/o.height)*100+'%');
 }
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
-let shown=-1;const slim=innerWidth<=760;
-function overlay(p){
-  if(calm||Math.abs(p-shown)<.0002)return;shown=p;
-  const a=1-ss(.05,.13,p);
-  $('name').style.opacity=1-ss(.13,.24,p);$('name').style.transform=`translateY(${-p*60}vh) scale(${1+p*1.2})`;
-  $('intro').style.opacity=a;$('intro').style.visibility=a<.02?'hidden':'visible';
-  says.forEach((e,i)=>{const w=win[i];const o=ss(w[0],w[1],p)*(1-ss(w[2],w[3],p));e.style.opacity=o;e.style.visibility=o?'visible':'hidden';if(o&&!slim)e.style.fontStretch=75+25*ss(w[0],w[1]+.05,p)+'%'});
-}
-window.site={overlay,onScroll,ss,clamp,calm,get target(){return target}};
-onScroll();overlay(target);
+window.site={ss,clamp,calm};
+const again=()=>{tr.push(...[...document.querySelectorAll('[data-hi]')].filter(e=>!e.dataset.en).map(e=>(e.dataset.en=e.textContent,e)))};again();
+if(store.get('lang')==='hi')setLang('hi');write();window.countPapers();
+onScroll();
+/* the 3D bust loads only when it is about to be seen */
+const add=(s,f)=>{const e=document.createElement('script');e.src=s;e.onload=f;document.body.append(e)};
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();add('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js',()=>add('avatar.js'))}},{rootMargin:'900px'}).observe($('av'));
 }
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="court.js"></script>
+<script src="banner.js"></script>
 </body>
 </html>
