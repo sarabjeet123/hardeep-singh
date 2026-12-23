@@ -13,7 +13,29 @@ const T=THREE,S=new T.Scene(),FOG=0xc5c8c9;
 S.fog=new T.Fog(FOG,46,150);
 R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
 const cam=new T.PerspectiveCamera(36,1,.1,400);
-const std=(c,r=.92,m=0,o={})=>new T.MeshStandardMaterial({color:c,roughness:r,metalness:m,...o});
+const std=(c,r=.92,m=0,o={})=>{const x=new T.MeshStandardMaterial({color:c,roughness:r,metalness:m,...o});return o.fog===false?x:engrave(x)};
+
+/* before the gavel falls the court is only an engraving; the blow spreads outwards and turns it to stone */
+const U={uR:{value:999},uT:{value:0}};
+function engrave(m){m.onBeforeCompile=s=>{s.uniforms.uR=U.uR;
+  s.vertexShader='varying vec3 vW;\n'+s.vertexShader.replace('#include <project_vertex>',`#include <project_vertex>
+  vec4 wq=vec4(transformed,1.);
+  #ifdef USE_INSTANCING
+  wq=instanceMatrix*wq;
+  #endif
+  vW=(modelMatrix*wq).xyz;`);
+  s.fragmentShader='varying vec3 vW;uniform float uR;\n'+s.fragmentShader.replace('#include <fog_fragment>',`#include <fog_fragment>
+  if(uR<400.){
+    float d=distance(vW,vec3(0.,3.,40.))+sin(vW.x*.9)*.8+sin(vW.y*1.7)*.6;
+    vec3 gn=abs(normalize(cross(dFdx(vW),dFdy(vW))));
+    float c=gn.y>.7?vW.z*.45:vW.y*2.2;float w=fwidth(c);
+    float ln=(1.-smoothstep(w*.7,w*1.7,abs(fract(c-.5)-.5)))*clamp(1.4-w*1.6,0.,1.);
+    float side=gn.x>.6?.16:0.;
+    vec3 paper=mix(vec3(.773,.784,.788),vec3(.1),ln*(gn.y>.7?.22:.62)+side);
+    gl_FragColor.rgb=mix(gl_FragColor.rgb,paper,smoothstep(uR-3.,uR,d));
+    float rim=smoothstep(uR-2.6,uR-.4,d)*(1.-smoothstep(uR-.4,uR+.5,d));
+    gl_FragColor.rgb=mix(gl_FragColor.rgb,vec3(.78,.1,.09),rim*.95);
+  }`)};m.extensions={derivatives:true};return m}
 
 /* weathered stone: soft blotches and block joints */
 function stoneTex(){const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');g.fillStyle='#dcdcda';g.fillRect(0,0,512,512);
@@ -105,6 +127,21 @@ const pans=[-1,1].map(s=>{const g=new T.Group();J.add(g);for(let k=0;k<3;k++){co
   lathe([[0,-3.35],[.5,-3.3],[.95,-3.1],[1.2,-2.86],[1.24,-2.88],[.98,-3.18],[.5,-3.38],[0,-3.43]],brz,0,0,0,g);return{g,s}});
 function tilt(a){beam.rotation.z=a;for(const p of pans)p.g.position.set(p.s*2.9*Math.cos(a),6.75+.34+p.s*2.9*Math.sin(a),0)}
 
+/* red file tape: it leads the way through the gates and ends wound round the scales */
+const pth=[[-30,.6,64],[-17,1.2,57],[-8,4.4,50],[-1,3.6,43],[2.4,3.4,36],[5,6,28],[1,8.4,19],[-3,7,10],[-1,8.2,1],[3,6.6,-9],[-1,9.4,-19],[-3.2,6.4,-29],[1.8,7.2,-38]].map(v=>new T.Vector3(...v));
+for(let i=0;i<=22;i++){const b=i/22*Math.PI*5;pth.push(new T.Vector3(Math.sin(b+1)*(.75-.3*i/22),F+5.6-i*.17,-46+Math.cos(b+1)*(.75-.3*i/22)))}
+const crv=new T.CatmullRomCurve3(pth,false,'centripetal'),SEG=900,rg=new T.BufferGeometry(),rp=[],ri=[],rl=[];
+{const up=new T.Vector3(0,1,0);for(let i=0;i<=SEG;i++){const u=i/SEG,c=crv.getPointAt(u),t=crv.getTangentAt(u),sd=new T.Vector3().crossVectors(t,up).normalize(),n=new T.Vector3().crossVectors(sd,t),a=1.15+Math.sin(u*34)*.75,w=.34-.2*ss(.84,.92,u),v=sd.multiplyScalar(Math.cos(a)*w).add(n.multiplyScalar(Math.sin(a)*w));
+  rp.push(c.x-v.x,c.y-v.y,c.z-v.z,c.x+v.x,c.y+v.y,c.z+v.z);rl.push(u,u);if(i<SEG){const k=i*2;ri.push(k,k+1,k+2,k+1,k+3,k+2)}}}
+rg.setAttribute('position',new T.Float32BufferAttribute(rp,3));rg.setAttribute('aU',new T.Float32BufferAttribute(rl,1));rg.setIndex(ri);rg.computeVertexNormals();
+const tapeM=new T.MeshStandardMaterial({color:0x8a0c0a,emissive:0x2c0302,roughness:.7,transparent:true,side:T.DoubleSide,fog:false});
+tapeM.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <fog_fragment>','gl_FragColor.a*=smoothstep(6.,11.,vViewPosition.z);');s.uniforms.uT=U.uT;s.vertexShader='attribute float aU;uniform float uT;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nfloat fl=1.-smoothstep(.78,.86,aU);transformed.y+=sin(aU*46.-uT*1.5)*.32*fl;transformed.x+=sin(aU*31.-uT*1.1)*.26*fl;')};
+const tape=new T.Mesh(rg,tapeM);tape.frustumCulled=false;S.add(tape);
+
+/* mist moving across the forecourt */
+const mist=[];{const c=document.createElement('canvas');c.width=512;c.height=128;const g=c.getContext('2d');for(let i=0;i<46;i++){const x=70+Math.random()*372,y=64+(Math.random()-.5)*44,q=18+Math.random()*40,a=g.createRadialGradient(x,y,0,x,y,q);a.addColorStop(0,'rgba(226,229,230,.2)');a.addColorStop(1,'rgba(226,229,230,0)');g.fillStyle=a;g.fillRect(0,0,512,128)}
+ const t=new T.CanvasTexture(c);for(let i=0;i<6;i++){const m=new T.Mesh(new T.PlaneGeometry(64,11),new T.MeshBasicMaterial({map:t,transparent:true,opacity:.8,depthWrite:false,fog:false}));m.position.set(0,3+i%3,14+i*4.2);m.renderOrder=2;S.add(m);mist.push({m,o:i*37,v:(i%2?1:-1)*(1.1+i*.22)})}}
+
 /* the gavel that opens the site; it hangs from the camera */
 S.add(cam);const rig=new T.Group();cam.add(rig);
 const wood=std(0x140a07,.32,.1,{fog:false}),band=std(0xd8d8d6,.25,.7,{fog:false});
@@ -117,10 +154,10 @@ put(turned([[0,0],[.07,0],[.065,.5],[.085,.9],[.06,1.1],[.095,1.3],[.095,1.75],[
 const block=turned([[0,0],[.62,0],[.66,.05],[.62,.11],[.52,.15],[.52,.19],[0,.19]],wood);block.position.set(0,-.19,0);rig.add(block);
 const wave=new T.Mesh(new T.RingGeometry(.93,1,72),new T.MeshBasicMaterial({color:0xffffff,transparent:true,fog:false,depthWrite:false,side:T.DoubleSide}));wave.rotation.x=-1.35;rig.add(wave);
 const gl=new T.PointLight(0xffffff,.9,9,1);gl.position.set(-1.6,2.2,2.4);rig.add(gl);
-const HIT=1.05,END=2.3,nm=document.getElementById('name');let shake=0;
+const HIT=1.05,OUT=2.3,END=3.7,nm=document.getElementById('name');let shake=0;
 function gavel(g){ // g: seconds since the visitor arrived
-  const on=g>=0&&g<END;rig.visible=on;shake=0;if(!on)return;
-  const out=ss(1.55,END,g),inn=ss(0,.35,g),k=tall?.54:.78;
+  U.uR.value=g<0||g>=END?999:g<HIT?0:3+(g-HIT)**1.45*46;const on=g>=0&&g<OUT;rig.visible=on;shake=0;if(!on)return;
+  const out=ss(1.5,OUT,g),inn=ss(0,.35,g),k=tall?.54:.78;
   rig.scale.setScalar(k);rig.position.set(tall?-.05:0,-.62-(1-inn)*1.8-out*2.6,-4);rig.rotation.set(.16,-.32,0);
   let r;if(g<.72)r=-.35-.75*ss(.1,.72,g);else if(g<HIT)r=-1.1*(1-((g-.72)/(HIT-.72))**2.6);else{const u=g-HIT;r=-Math.abs(Math.sin(u*13))*.16*Math.exp(-u*6)-out*.5}
   arm.rotation.z=r;
@@ -157,6 +194,8 @@ function draw(p,t,intro=1){
   const o=ss(.03,.22,p)*1.45;for(const d of doors)d.g.rotation.y=d.s*o;
   tilt((1-ss(.68,.98,p))*.3*Math.cos(p*34)+Math.sin(t*.7)*.018);
   const out=p<.58;for(const b of birds){b.m.visible=out;if(out){const q=(t*b.v+b.o)%84-42;b.m.position.set(q,b.h+Math.sin(t*.5+b.o)*.8,b.z);const w=Math.sin(t*b.f)*.45,a=b.m.geometry.attributes.position;a.setY(2,w);a.setY(4,w);a.needsUpdate=true}}
+  U.uT.value=t;const drawn=ga<0?1:ss(HIT+.3,HIT+1.9,ga);rg.setDrawRange(0,Math.floor(SEG*clamp((.27+ss(.02,.95,p)*.8)*drawn))*6);
+  for(const c of mist){c.m.visible=out;if(out){const q=(t*c.v+c.o+900)%130-65;c.m.position.x=q;c.m.material.opacity=.85*(1-ss(38,62,Math.abs(q)))*(1-ss(.36,.5,p))}}
   dust.visible=p>.4;dust.position.y=Math.sin(t*.12)*.5;dust.position.x=Math.sin(t*.09)*.4;
   document.getElementById('shade').style.opacity=1-.3*ss(.6,.8,p);
   R.render(S,cam)}
@@ -172,7 +211,7 @@ else if(!window.HOLD){
     p+=(window.site.target-p)*(1-Math.exp(-dt*6));cx+=(mx-cx)*dt*2.5;cy+=(my-cy)*dt*2.5;
     // the gavel falls on arrival, and again each time the visitor comes back to the top
     if(p>.3)armed=true;if(armed&&p<.01){armed=false;start()}
-    if(ga>=0){ga+=dt;if(!slam&&(ga>=HIT||p>.04)){slam=true;nm.classList.replace('wait','slam')}if(ga>END||p>.04)ga=-1}
+    if(ga>=0){ga+=dt;if(!slam&&(ga>=HIT||p>.04)){slam=true;nm.classList.replace('wait','slam')}if(ga>END||p>.06)ga=-1}
     // if this device draws slowly, lower the resolution instead of dropping frames
     if(t-t0>1.5){slow+=raw;if(++n===40){if(slow/n>.024&&q>.7){q*=.8;size(true)}slow=n=0}}
     const i=clamp((t-t0)/2.6);draw(p,t,1-(1-i)**3);overlay(p)};
